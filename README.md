@@ -2,6 +2,12 @@
 
 起手思路：首先我想初步实现TcpClient功能，结合之前学的知识使用Socket来实现连接
 
+# 项目重点功能截图
+<img width="2396" height="1179" alt="image" src="https://github.com/user-attachments/assets/ef9338a2-04b5-4125-9559-f509f93b2b4e" />
+采集的数据默认是byte，这里开了模拟采集数据，模拟一些假数据传给HSL来体现图表功能，下图是开启了滚动显示的视觉效果
+<img width="1367" height="868" alt="image" src="https://github.com/user-attachments/assets/777d8020-0337-4065-95fa-ccc0e406e826" />
+
+
 
 # 1.Tcp客户端连接
 

@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\programmer\\CustomS7Net\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4B1A5F9-37D9-45AB-B635-6C2FA823DAF9}|CustomS7Net\\CustomS7Net.csproj|d:\\programmer\\customs7net\\customs7net\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B4B1A5F9-37D9-45AB-B635-6C2FA823DAF9}|CustomS7Net\\CustomS7Net.csproj|solutionrelative:customs7net\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4B1A5F9-37D9-45AB-B635-6C2FA823DAF9}|CustomS7Net\\CustomS7Net.csproj|D:\\programmer\\CustomS7Net\\customs7net\\pages\\modbuspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B4B1A5F9-37D9-45AB-B635-6C2FA823DAF9}|CustomS7Net\\CustomS7Net.csproj|solutionrelative:customs7net\\pages\\modbuspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4B1A5F9-37D9-45AB-B635-6C2FA823DAF9}|CustomS7Net\\CustomS7Net.csproj|D:\\programmer\\CustomS7Net\\customs7net\\connection\\modbusconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4B1A5F9-37D9-45AB-B635-6C2FA823DAF9}|CustomS7Net\\CustomS7Net.csproj|solutionrelative:customs7net\\connection\\modbusconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4B1A5F9-37D9-45AB-B635-6C2FA823DAF9}|CustomS7Net\\CustomS7Net.csproj|d:\\programmer\\customs7net\\customs7net\\pages\\modbuspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4B1A5F9-37D9-45AB-B635-6C2FA823DAF9}|CustomS7Net\\CustomS7Net.csproj|solutionrelative:customs7net\\pages\\modbuspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\programmer\\CustomS7Net\\CustomS7Net\\Form1.cs",
+              "RelativeDocumentMoniker": "CustomS7Net\\Form1.cs",
+              "ToolTip": "D:\\programmer\\CustomS7Net\\CustomS7Net\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "CustomS7Net\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T06:20:10.226Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ModbusPage.cs",
+              "DocumentMoniker": "D:\\programmer\\CustomS7Net\\CustomS7Net\\Pages\\ModbusPage.cs",
+              "RelativeDocumentMoniker": "CustomS7Net\\Pages\\ModbusPage.cs",
+              "ToolTip": "D:\\programmer\\CustomS7Net\\CustomS7Net\\Pages\\ModbusPage.cs",
+              "RelativeToolTip": "CustomS7Net\\Pages\\ModbusPage.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T07:02:38.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ModbusConnect.cs",
+              "DocumentMoniker": "D:\\programmer\\CustomS7Net\\CustomS7Net\\Connection\\ModbusConnect.cs",
+              "RelativeDocumentMoniker": "CustomS7Net\\Connection\\ModbusConnect.cs",
+              "ToolTip": "D:\\programmer\\CustomS7Net\\CustomS7Net\\Connection\\ModbusConnect.cs",
+              "RelativeToolTip": "CustomS7Net\\Connection\\ModbusConnect.cs",
+              "ViewState": "AQIAAEgAAAAAAAAAAAAAAG8AAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T06:58:35.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ModbusPage.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\programmer\\CustomS7Net\\CustomS7Net\\Pages\\ModbusPage.cs",
+              "RelativeDocumentMoniker": "CustomS7Net\\Pages\\ModbusPage.cs",
+              "ToolTip": "D:\\programmer\\CustomS7Net\\CustomS7Net\\Pages\\ModbusPage.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "CustomS7Net\\Pages\\ModbusPage.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T06:52:42.998Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -18,7 +18,7 @@ namespace CustomS7Net
             Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(new Form1());
 
-            if (!HslCommunication.Authorization.SetAuthorizationCode("e0397905-7455-4533-8c7a-3ec89b68b2a7"))
+            if (!HslCommunication.Authorization.SetAuthorizationCode("这里自己写HSL的激活码"))
             {
                 Console.WriteLine("active failed");
                 Console.ReadLine();
